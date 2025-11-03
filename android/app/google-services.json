@@ -1,0 +1,178 @@
+{
+  "project_info": {
+    "project_number": "252907239197",
+    "project_id": "goind-delivery",
+    "storage_bucket": "goind-delivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252907239197:android:5051c9e6a983f2860f13f4",
+        "android_client_info": {
+          "package_name": "es.goind.delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo3YqhZDw2Nvx5ZBM8NoajwbjLHNTLjAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "252907239197-22bl66cadk5lnp8sgagdcfvchfmenrp1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "es.goind.riders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252907239197:android:15f6b606d1ee94d40f13f4",
+        "android_client_info": {
+          "package_name": "es.goind.delivery.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo3YqhZDw2Nvx5ZBM8NoajwbjLHNTLjAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "252907239197-22bl66cadk5lnp8sgagdcfvchfmenrp1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "es.goind.riders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252907239197:android:62cbcb41e43c74a40f13f4",
+        "android_client_info": {
+          "package_name": "es.goind.goind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "252907239197-86sbrobrj6ushvgntqj0jt4od4tfebvi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.goind.goind",
+            "certificate_hash": "8d1dbfc15a3d0aabd088c374c66d282f62f5dfbc"
+          }
+        },
+        {
+          "client_id": "252907239197-lmu0hb5lbo6r67sn093e9aeqmj2i9r5h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.goind.goind",
+            "certificate_hash": "164cc1bb53f2dfceaf116d39f0474c5c632a6729"
+          }
+        },
+        {
+          "client_id": "252907239197-tmn6clj1pm19hmr7fi3jql95ifnn6i6b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.goind.goind",
+            "certificate_hash": "c5508ae3d9a65b578dc6f5c0493076b217677d74"
+          }
+        },
+        {
+          "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo3YqhZDw2Nvx5ZBM8NoajwbjLHNTLjAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "252907239197-22bl66cadk5lnp8sgagdcfvchfmenrp1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "es.goind.riders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252907239197:android:bccf33fd77abfd130f13f4",
+        "android_client_info": {
+          "package_name": "es.goind.tienda"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo3YqhZDw2Nvx5ZBM8NoajwbjLHNTLjAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "252907239197-30gr0ktgrlig010tc84pn80p023eump6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "252907239197-22bl66cadk5lnp8sgagdcfvchfmenrp1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "es.goind.riders"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
