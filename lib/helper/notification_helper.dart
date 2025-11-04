@@ -101,7 +101,8 @@ class NotificationHelper {
       }else {
         String? type = message.data['type'];
 
-        if (type != 'assign' && type != 'new_order' && type != 'order_request') {
+        // Show notification for all types except 'assign' (order_request and new_order should also show)
+        if (type != 'assign') {
           NotificationHelper.showNotification(message, flutterLocalNotificationsPlugin);
           Get.find<OrderController>().getCurrentOrders();
           Get.find<OrderController>().getLatestOrders();
@@ -137,17 +138,29 @@ class NotificationHelper {
   }
 
   static Future<void> showNotification(RemoteMessage message, FlutterLocalNotificationsPlugin fln) async {
+    String? title;
+    String? body;
+    String? image;
+    NotificationBodyModel? notificationBody = convertNotification(message.data);
+
+    title = message.data['title'];
+    body = message.data['body'];
+    image = (message.data['image'] != null && message.data['image'].isNotEmpty) ? message.data['image'].startsWith('http') ? message.data['image']
+      : '${AppConstants.baseUrl}/storage/app/public/notification/${message.data['image']}' : null;
+
+    // Play sound for foreground notifications (when app is open)
+    // This ensures sound plays even when app is in foreground
+    try {
+      final audioPlayer = AudioPlayer();
+      await audioPlayer.play(AssetSource('notification.mp3'));
+      // Don't wait for playback to finish, let it play in background
+    } catch (e) {
+      if (kDebugMode) {
+        print('Error playing notification sound: $e');
+      }
+    }
+
     if(!GetPlatform.isIOS) {
-      String? title;
-      String? body;
-      String? image;
-      NotificationBodyModel? notificationBody = convertNotification(message.data);
-
-      title = message.data['title'];
-      body = message.data['body'];
-      image = (message.data['image'] != null && message.data['image'].isNotEmpty) ? message.data['image'].startsWith('http') ? message.data['image']
-        : '${AppConstants.baseUrl}/storage/app/public/notification/${message.data['image']}' : null;
-
       if(image != null && image.isNotEmpty) {
         try{
           await showBigPictureNotificationHiddenLargeIcon(title, body, notificationBody, image, fln);
